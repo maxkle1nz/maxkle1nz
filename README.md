@@ -30,8 +30,8 @@ If you like raw code and aren't afraid of the AI frontier, come along. And if yo
 
 <!-- now-playing:start -->
 <p>
-<a href="https://github.com/maxkle1nz/m1nd"><img src="assets/cards/m1nd.svg" width="415" alt="m1nd"></a>
 <a href="https://github.com/maxkle1nz/deviance-skills"><img src="assets/cards/deviance-skills.svg" width="415" alt="deviance-skills"></a>
+<a href="https://github.com/maxkle1nz/m1nd"><img src="assets/cards/m1nd.svg" width="415" alt="m1nd"></a>
 </p>
 <p>
 <a href="https://github.com/maxkle1nz/wingman-agy"><img src="assets/cards/wingman-agy.svg" width="415" alt="wingman-agy"></a>
