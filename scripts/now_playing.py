@@ -160,7 +160,7 @@ def count_lines(name):
 def main():
     repos, _ = api(f"https://api.github.com/users/{USER}/repos?per_page=100&type=owner&sort=pushed")
     now = datetime.now(timezone.utc)
-    pool = [r for r in repos if not r["fork"] and not r.get("archived") and not r.get("disabled") and r["name"] != USER]
+    pool = [r for r in repos if not r["fork"] and not r.get("archived") and not r.get("disabled") and r["name"] not in {USER, "m1nd"}]
     top = pool[:TOP]
     cards_dir = ROOT / "assets" / "cards"
     cards_dir.mkdir(parents=True, exist_ok=True)
