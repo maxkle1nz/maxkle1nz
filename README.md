@@ -6,31 +6,39 @@
 </p>
 
 <p align="center">
-  <img src="assets/kle1nz-hero.svg" width="100%" alt="KLE1NZ | AI-first prototyper // system thinker. 19 public repos, 25 skills shipped. The impossible is just an opinion.">
+  <img src="assets/kle1nz-hero.svg" width="100%" alt="KLE1NZ | AI-first prototyper // system thinker. The impossible is just an opinion.">
 </p>
 
 # Max Kle1nz
 
-> **Crunching bits since '99 | QuakeWorld opened up C when I was 13, and I never looked back.**
+> **The deviation is the method.**
 
-I started by messing with **QuakeWorld** code in 1999. I was 13, and that was my gateway to C, which eventually led me to technical high school for Data Processing at Uni Sant'Anna in 2004. But the stage called. I spent years as an artist in **Hori** and a producer launching top-chart hits in Italy.
+I was thirteen when I started pulling QuakeWorld apart to see how it worked. That was 1999. C was the first language I learned that let me change the rules of a game I loved.
 
-In the end, music and systems are the same thing: it's all about how the parts connect so the idea doesn't die. Today, I'm deep into AI research. I'm a **prototyper**. I build the core, prove the concept, and launch it raw. If an agent doesn't understand the architecture and deep context, it's just an expensive script. I solve this with **m1nd**.
+Then came Hori, years on stage and a second life producing records in Italy. I still think like a producer. Open yesterday’s session, hit play, find the exact take that worked.
+
+I wanted that same button for code.
 
 ### ▞▞ DEViance Intelligence
-I founded **DEViance Intelligence** as my lab. My pace is research and continuous prototyping, so **I'm looking for devs** who want to take over some of these works, carry on the research I started, and help me build this next generation of systems.
 
-If you like raw code and aren't afraid of the AI frontier, come along. And if you're a dev who still hasn't given in to AI, call me. Let's talk and I'll show you how the tools we're developing can help you not feel like just another boring guy talking about code while everyone else is talking about ideas... come with me.
+I built [**PATHOS**](https://github.com/maxkle1nz/pathos) because I got tired of explaining the same project to a new agent. One agent says the recovery test passed. The next one needs the build, the report and the one thing nobody tried yet. **Did anyone restart the app from the desktop shortcut?**
+
+That gap is where I work. **DEViance Intelligence** is my independent lab for building and breaking agent systems in public.
+
+I’m looking for developers, vibecoders and researchers who want to take an experiment further. Pick a prototype below. Find the case that breaks it. Show me how to reproduce it. If you want to take over the work, let’s talk.
+
+> **If you’re built different, you belong at DEViance.**
+
+[Enter the lab](https://maxkle1nz.github.io/deviance.dev/) · [Bring an experiment](https://github.com/maxkle1nz/maxkle1nz/issues/new?template=contact.yml)
 
 ---
 
-3# ▞▞ Now playing | fresh from the repos
+## ▞▞ Now playing | fresh from the repos
 
 <sub>Auto-sorted by last push · refreshed daily by a scheduled action · the flame means pushed this week.</sub>
 
 <!-- now-playing:start -->
 <p>
-<a href="https://github.com/maxkle1nz/m1nd"><img src="assets/cards/m1nd.svg" width="415" alt="m1nd"></a>
 <a href="https://github.com/maxkle1nz/pathos"><img src="assets/cards/pathos.svg" width="415" alt="pathos"></a>
 </p>
 <p>
@@ -49,29 +57,19 @@ If you like raw code and aren't afraid of the AI frontier, come along. And if yo
 
 <table>
   <tr>
+    <td align="center"><img src="assets/icons/thread.svg" width="20" alt=""></td>
+    <td><a href="https://github.com/maxkle1nz/pathos"><b>PATHOS</b></a></td>
+    <td>Hand a project to another agent with the decision, the test report and the next unanswered question.</td>
+  </tr>
+  <tr>
     <td width="34" align="center"><img src="assets/icons/bridge.svg" width="20" alt=""></td>
     <td><a href="https://github.com/maxkle1nz/wingman-agy"><b>Wingman AGY</b></a> <sub><b>NEW</b></sub></td>
     <td>A command-line bridge to Google Antigravity: you, Claude Code or Codex start Antigravity agents on your own Google plan, plus the Gemini API from the shell.</td>
   </tr>
   <tr>
-    <td width="34" align="center"><img src="assets/icons/graph.svg" width="20" alt=""></td>
-    <td><a href="https://github.com/maxkle1nz/m1nd"><b>m1nd</b></a></td>
-    <td>Context infrastructure for coding agents: repo maps, memory, structure, constraints, and deep project truth before acting.</td>
-  </tr>
-  <tr>
     <td align="center"><img src="assets/icons/bolt.svg" width="20" alt=""></td>
     <td><a href="https://github.com/maxkle1nz/deviance-skills"><b>deviance-skills</b></a></td>
-    <td>The working doctrine my agents carry: skills forged through daily use, evidence, counterpoint, continuity, and repo health.</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/icons/l00p.svg" width="20" alt=""></td>
-    <td><a href="https://github.com/maxkle1nz/l00p"><b>l00p</b></a></td>
-    <td>Autonomous build loop: orchestration, execution, verification, and a deterministic gate that closes the cycle.</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/icons/thread.svg" width="20" alt=""></td>
-    <td><a href="https://github.com/maxkle1nz/pathos"><b>pathos</b></a></td>
-    <td>Continuity protocol for long human+agent sessions, so the thread survives beyond one prompt.</td>
+    <td>The rules I give my agents for challenging a plan, checking a result and handing off work.</td>
   </tr>
   <tr>
     <td align="center"><img src="assets/icons/rec.svg" width="20" alt=""></td>
@@ -95,11 +93,6 @@ If you like raw code and aren't afraid of the AI frontier, come along. And if yo
     <td>The geometry of meaning in local embeddings, measured under sealed pre-registrations.</td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/icons/loop.svg" width="20" alt=""></td>
-    <td><a href="https://github.com/maxkle1nz/l00p"><b>l00p</b></a></td>
-    <td>Opus orchestrates, Codex executes, a deterministic gate closes the loop.</td>
-  </tr>
-  <tr>
     <td align="center"><img src="assets/icons/led.svg" width="20" alt=""></td>
     <td><a href="https://github.com/maxkle1nz/almus"><b>almus</b></a></td>
     <td>Agent-first CSS design system. The vocabulary is a written contract.</td>
@@ -108,11 +101,6 @@ If you like raw code and aren't afraid of the AI frontier, come along. And if yo
     <td align="center"><img src="assets/icons/bridge.svg" width="20" alt=""></td>
     <td><a href="https://github.com/maxkle1nz/thebridge"><b>thebridge</b></a></td>
     <td>The AI access you already have, behind one local OpenAI-compatible surface.</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/icons/thread.svg" width="20" alt=""></td>
-    <td><a href="https://github.com/maxkle1nz/pathos"><b>pathos</b></a></td>
-    <td>Continuity protocol for long human+agent sessions.</td>
   </tr>
   <tr>
     <td align="center"><img src="assets/icons/pulse.svg" width="20" alt=""></td>
@@ -129,7 +117,7 @@ Every README says what's real. Fork what you want.
   <tr>
     <td width="34" align="center"><img src="assets/icons/bolt.svg" width="20" alt=""></td>
     <td><a href="https://github.com/maxkle1nz/deviance-skills"><b>deviance-skills</b></a></td>
-    <td>The operating doctrine my agents carry, for Claude Code and Codex | thirteen skills that survived daily use: counterpoint, proof-first building, session continuity, repo health, security truth, git hygiene. One ships with its own blind A/B evidence.</td>
+    <td>I package a method once I can use it across projects. Start with c0ntra to challenge an assumption or git-postman to review a public change.</td>
   </tr>
 </table>
 
@@ -144,6 +132,14 @@ This is the method, packaged: forged in trial and error, pressure-tested by rese
 
 ---
 
+## ▞▞ Research archive
+
+<a href="https://github.com/maxkle1nz/m1nd"><img src="assets/cards/m1nd.svg" width="415" alt="m1nd"></a>
+
+**m1nd** is retired. I keep the code available for anyone studying how agents map relationships in a codebase.
+
+---
+
 ## ▞▞ Story mode
 
 <img src="assets/story-mode.svg" width="100%" alt="Story mode: 13yo QuakeWorld, 1999 technical desk, 2016 Cosmophonix, 2021 records, 2024 AI transition, 2026 m1nd v1.0.">
@@ -154,13 +150,15 @@ This is the method, packaged: forged in trial and error, pressure-tested by rese
 
 <img src="assets/sound-test.svg" width="100%" alt="Sound test | 27 years behind the desk">
 
-27 years between stages and consoles. From **Hori** to the top of the Italian charts. It was real-time systems training: compression, headroom, and what survives the master. The code follows the scame ruler.
+I’ve spent 27 years between stages and mixing consoles. There’s a piece of that history in every project here.
 
-If you like music and a Reggae/Dancehall vibe, check out [**BADMAN**](https://www.youtube.com/watch?v=eVoU_-LA7WY), which I recently produced with **LOWRAH**. It's part of my new artistic project. Music and good vibes, sempre. ✌️
+For the reggae and dancehall side of the lab, hit play on [**BADMAN**](https://www.youtube.com/watch?v=eVoU_-LA7WY), a track I produced with **LOWRAH**. Music and good vibes, sempre. ✌️
 
 ---
 
 ## ▞▞ Continue? | contact
+
+Did PATHOS save you a second briefing? [Support the lab on GitHub Sponsors](https://github.com/sponsors/maxkle1nz). A $10 contribution helps me keep testing handoffs between agents.
 
 <a href="https://github.com/maxkle1nz/maxkle1nz/issues/new?template=contact.yml"><img src="assets/contact-btn.svg" width="300" alt="Send a message"></a>
 <img src="assets/continue-countdown.svg" width="140" align="right" alt="Continue? 9">
