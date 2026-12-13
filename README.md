@@ -40,14 +40,15 @@ I’m looking for developers, vibecoders and researchers who want to take an exp
 <!-- now-playing:start -->
 <p>
 <a href="https://github.com/maxkle1nz/pathos"><img src="assets/cards/pathos.svg" width="415" alt="pathos"></a>
-</p>
-<p>
-<a href="https://github.com/maxkle1nz/wingman-agy"><img src="assets/cards/wingman-agy.svg" width="415" alt="wingman-agy"></a>
 <a href="https://github.com/maxkle1nz/deviance-skills"><img src="assets/cards/deviance-skills.svg" width="415" alt="deviance-skills"></a>
 </p>
 <p>
+<a href="https://github.com/maxkle1nz/wingman-agy"><img src="assets/cards/wingman-agy.svg" width="415" alt="wingman-agy"></a>
 <a href="https://github.com/maxkle1nz/qw-antilag-study"><img src="assets/cards/qw-antilag-study.svg" width="415" alt="qw-antilag-study"></a>
+</p>
+<p>
 <a href="https://github.com/maxkle1nz/homebrew-tap"><img src="assets/cards/homebrew-tap.svg" width="415" alt="homebrew-tap"></a>
+<a href="https://github.com/maxkle1nz/deviance.dev"><img src="assets/cards/deviance.dev.svg" width="415" alt="deviance.dev"></a>
 </p>
 <!-- now-playing:end -->
 
